@@ -1,0 +1,60 @@
+# Dataset files
+birdclef-2026/train_audio/
+birdclef-2026/test_soundscapes/
+birdclef-2026/train_soundscapes/
+
+# Model files
+*.pkl
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pb
+
+# Data files
+*.npy
+*.parquet
+*.feather
+*.csv
+*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.tar
+*.gz
